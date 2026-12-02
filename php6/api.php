@@ -32,7 +32,7 @@ set_exception_handler(function (Throwable $e): void {
     fail(500, 'Внутрішня помилка сервера');
 });
 
-// ---------- Обробники ----------
+// Обробники 
 
 function listArticles(ArticleRepository $repo): void
 {
@@ -75,7 +75,7 @@ function publishArticle(ArticleRepository $repo, ?string $idRaw): void
     ok(200, $article);
 }
 
-// ---------- Маршрутизація ----------
+// Маршрутизація 
 
 $method   = $_SERVER['REQUEST_METHOD'];
 $resource = queryParam('resource');
