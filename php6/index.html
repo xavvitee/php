@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Блог (клієнт API)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Блог</h1>
+  <p class="hint">Клієнт для <code>api.php?resource=articles</code></p>
+
+  <input id="search" type="search" placeholder="Пошук за заголовком...">
+
+  <h2>Нова стаття</h2>
+  <form id="add-form">
+    <input name="title" placeholder="Заголовок" required>
+    <input name="author" placeholder="Автор" required>
+    <textarea name="content" rows="4" placeholder="Текст статті" required></textarea>
+    <button type="submit">Опублікувати</button>
+  </form>
+  <div id="form-error" class="error"></div>
+
+  <h2>Статті</h2>
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
