@@ -1,7 +1,6 @@
 <?php
 declare(strict_types=1);
 
-// Практична №7: api.php з практикуму №6 + профілювання, усунення N+1, кеш.
 // GET-список: impl=slow|fast, author=..., recent=N.
 // Профілювання у заголовках: X-Exec-Time-Ms, X-Peak-Memory-MB, X-SQL-Queries.
 
