@@ -1,17 +1,17 @@
-ПРАКТИЧНА РОБОТА №7, ВАРІАНТ 3. ВИМІРИ «ДО» (N+1, без індексу, без кешу)
+ВИМІРИ «ДО» (N+1, без індексу, без кешу)
 Тестові дані: ≈2012 статей. Навантаження: ab -n 200 -c 20
 
-=== 1. EXPLAIN до індексу ===
+1. EXPLAIN до індексу
 EXPLAIN SELECT * FROM articles WHERE author = 'Автор 1';
 id=1 | select_type=SIMPLE | table=articles | type=ALL | possible_keys=NULL | key=NULL | key_len=NULL | ref=NULL | rows=1916 | Extra=Using where
 
-=== 2. Час, пам'ять, SQL-запити ===
+2. Час, пам'ять, SQL-запити
 curl.exe -s -D - -o NUL "http://localhost/lab7/api.php?resource=articles&impl=slow"
 Запуск 1: X-Exec-Time-Ms: 1057.53 | X-Peak-Memory-MB: 16.00 | X-SQL-Queries: 2013
 Запуск 2: X-Exec-Time-Ms: 950.36  | X-Peak-Memory-MB: 12.00 | X-SQL-Queries: 2013
 Запуск 3: X-Exec-Time-Ms: 970.12  | X-Peak-Memory-MB: 10.00 | X-SQL-Queries: 2013
 
-=== 3. ab: список статей (impl=slow) ===
+3. ab: список статей (impl=slow)
 ab.exe -n 200 -c 20 "http://localhost/lab7/api.php?resource=articles&impl=slow"
 Document Path:          /lab7/api.php?resource=articles&impl=slow
 Document Length:        1249629 bytes
