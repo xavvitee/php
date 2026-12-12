@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-// Файловий кеш з TTL (крок 6)
+// Файловий кеш з TTL 
 
 const CACHE_TTL = 60; // секунд
 
