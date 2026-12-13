@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="uk">
+<meta charset="UTF-8">
+<title>Демо CSRF (лише для власного локального сервера)</title>
+<p>Імітація чужої сторінки: форма без токена. Очікується відповідь 403.</p>
+<form method="post" action="../delete.php">
+  <input type="hidden" name="id" value="1">
+  <button>Отримати приз</button>
+</form>
+</html>
