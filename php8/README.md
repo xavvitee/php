@@ -2,7 +2,7 @@
 
 
 ## Запуск
-Імпортувати `schema.sql`, за потреби змінити `db.php`, відкрити `http://localhost/php8/index.php`.
+Імпортувати `schema.sql`, відкрити `http://localhost/php8/index.php`.
 
 ## Звіт «до/після»
 | Ціль | Перевірка | До | Після |
